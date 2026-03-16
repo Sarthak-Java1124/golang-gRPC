@@ -23,5 +23,7 @@ func main() {
 	defer conn.Close()
 
 	// callSayHello(client)
-	callSayHelloServerStream(client, names)
+	// callSayHelloServerStream(client, names)
+	callSayHelloClientStream(client, names)
+
 }
